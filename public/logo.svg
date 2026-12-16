@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 900" role="img" aria-label="AXIOM Institute logo: a drawing compass standing over an open book">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9c65a"/><stop offset=".3" stop-color="#b98a25"/><stop offset=".55" stop-color="#edd06c"/><stop offset=".8" stop-color="#b48420"/><stop offset="1" stop-color="#d9b347"/></linearGradient>
+<linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcb548"/><stop offset="1" stop-color="#b3851f"/></linearGradient>
+<linearGradient id="leg" gradientUnits="userSpaceOnUse" x1="318" y1="440" x2="366" y2="462"><stop offset="0" stop-color="#2f74ae"/><stop offset=".25" stop-color="#1c568f"/><stop offset=".8" stop-color="#143f70"/><stop offset="1" stop-color="#0c2a50"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f74ae"/><stop offset=".45" stop-color="#1c568f"/><stop offset="1" stop-color="#103661"/></linearGradient>
+<radialGradient id="pin" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff0a8"/><stop offset=".55" stop-color="#e8c352"/><stop offset="1" stop-color="#a87a1b"/></radialGradient>
+<radialGradient id="disc" cx=".42" cy=".36" r=".75"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#eae7e0"/></radialGradient>
+<g id="half">
+ <path fill="url(#leg)" d="M403 250 272 562C251 573 243 588 246 607 248 622 246 634 241 650L246 655 238 671 242 676 222 732 261 673 262 660 269 655 433 298Z"/>
+ <path fill="none" stroke="#6fa6d6" stroke-opacity=".65" stroke-width="3" stroke-linecap="round" d="M400 268 277 563"/>
+</g>
+<g id="ray" fill="none" stroke="url(#page)" stroke-width="10" stroke-linecap="round"><path d="M387 527 426 624M335 567 405 636M320 630 388 652"/></g>
+<g id="leaf"><path fill="url(#page)" d="M299 667C372 664 434 690 441 744 398 712 336 713 262 716Z"/><path fill="url(#page)" d="M257 724C332 720 402 727 439 758 388 741 320 736 248 739Z"/><path fill="none" stroke="#f7f4ec" stroke-width="5" stroke-linecap="round" d="M333 701C366 702 392 709 414 722"/><path fill="none" stroke="#f3dc8c" stroke-opacity=".7" stroke-width="3" stroke-linecap="round" d="M303 671C366 669 413 686 431 716"/></g>
+</defs>
+<circle cx="448" cy="452" r="428" fill="url(#disc)"/>
+<circle cx="448" cy="452" r="416" fill="none" stroke="#8a6414" stroke-width="25"/>
+<circle cx="448" cy="452" r="416" fill="none" stroke="url(#gold)" stroke-width="21"/>
+<circle cx="448" cy="452" r="419" fill="none" stroke="#fff1b0" stroke-opacity=".55" stroke-width="3"/>
+<rect x="281" y="412" width="334" height="22" rx="11" fill="url(#blue)"/>
+<rect x="437" y="396" width="21" height="52" rx="9" fill="url(#blue)"/>
+<use xlink:href="#half"/><use xlink:href="#half" transform="matrix(-1 0 0 1 896 0)"/>
+<rect x="434" y="172" width="29" height="26" fill="#143f70"/>
+<rect x="423" y="92" width="50" height="86" rx="10" fill="url(#blue)"/>
+<path d="M431 104V166" stroke="#7db2df" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+<path d="M417 190H479Q494 190 494 205V248C494 280 474 299 448 299S402 280 402 248V205Q402 190 417 190Z" fill="url(#blue)"/>
+<path d="M409 246V207Q409 197 419 197H474" fill="none" stroke="#7db2df" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="447" cy="240" r="20" fill="#0c2a50"/><circle cx="447" cy="240" r="17.5" fill="url(#pin)"/>
+<path d="M450 507V624" stroke="#c99d33" stroke-width="10" stroke-linecap="round"/>
+<use xlink:href="#ray"/><use xlink:href="#ray" transform="matrix(-1 0 0 1 900 0)"/>
+<use xlink:href="#leaf"/><use xlink:href="#leaf" transform="matrix(-1 0 0 1 898 0)"/>
+<path fill="url(#blue)" d="M245 745C336 744 404 752 430 776Q449 790 468 776C494 752 562 744 653 745L664 763C578 760 506 770 470 801H428C392 770 320 760 234 763Z"/>
+<circle cx="449" cy="759" r="10" fill="url(#pin)" stroke="#8a6414" stroke-width="2"/>
+</svg>

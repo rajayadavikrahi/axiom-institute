@@ -1,0 +1,2 @@
+'use client';
+export default function ErrorPage({ reset }: { error: Error; reset: () => void }) { return <div className="desk"><div className="wrap"><h1>This page didn’t load</h1><p className="lead">The server didn’t respond in time. Try again, and if it keeps happening, check your connection.</p><p style={{ marginTop: 28 }}><button className="btn" onClick={reset}>Try again</button></p></div></div>; }

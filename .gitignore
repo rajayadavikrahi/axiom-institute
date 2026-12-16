@@ -1,0 +1,10 @@
+node_modules
+.next
+.vercel
+.env*
+!.env.example
+.localdb
+next-env.d.ts
+*.tsbuildinfo
+ADMIN-SETUP-LINK.txt
+*-LINK.txt
